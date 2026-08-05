@@ -10,10 +10,6 @@
       "maxDuration": 60
     }
   },
-  "env": {
-    "NEXT_PUBLIC_SITE_URL": "@next_public_site_url",
-    "NEXT_PUBLIC_API_URL": "@next_public_api_url"
-  },
   "redirects": [
     {
       "source": "/booking/confirmation",
