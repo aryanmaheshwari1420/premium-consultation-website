@@ -4,7 +4,6 @@
   "installCommand": "npm install",
   "framework": "nextjs",
   "outputDirectory": ".next",
-  "serverlessFunctionRegion": "us-east-1",
   "regions": ["us-east-1"],
   "functions": {
     "api/**/*.ts": {
